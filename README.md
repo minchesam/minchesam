@@ -59,45 +59,11 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=minchesam&show_icons=true&hide_border=true&bg_color=050805&title_color=39FF88&icon_color=39FF88&text_color=FFFFFF&include_all_commits=true"/>
-
-<img height="180" src="https://github-readme-streak-stats.demolab.com?user=minchesam&theme=chartreuse-dark&hide_border=true&background=050805"/>
-
-</div>
-
-## 💻 Most Used Languages
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minchesam&layout=compact&hide_border=true&bg_color=050805&title_color=39FF88&text_color=FFFFFF&langs_count=10"/>
-
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=minchesam&theme=matrix&no-frame=true&no-bg=true&row=1&column=7"/>
-
-</div>
-
 ## 🐍 Contribution Snake
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/minchesam/minchesam/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=minchesam&bg_color=050805&color=FFFFFF&line=39FF88&point=39FF88&area=true&hide_border=true" width="100%"/>
 
 </div>
 
