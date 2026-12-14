@@ -18,8 +18,8 @@
 ## 👋 About Me
 
 - 🎓 Information Systems Engineering Undergraduate at SLIIT
-- 📊 Interested in Business Data Analytics & Business Intelligence
-- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 📊 Interested in Business Data Analytics / Business Intelligence and Database Engineering
+- 🤖 Exploring Artificial Intelligence / Machine Learning and Database creation 
 - 📈 Passionate about Data Visualization and Database Management
 - 🌍 Based in Colombo, Sri Lanka
 
@@ -30,6 +30,7 @@
 - Data Visualization
 - AI & Machine Learning
 - Database Management
+- Database Engineering
 
 ## 🛠️ Tech Stack
 
